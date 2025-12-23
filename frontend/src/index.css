@@ -1,0 +1,43 @@
+a {
+  text-decoration: none;
+}
+
+.form-control::placeholder {
+  color: #adb5bd;
+  opacity: 1;
+}
+
+.max-width-480 {
+  max-width: 480px !important;
+}
+.max-width-600 {
+  max-width: 600px !important;
+}
+.max-width-800 {
+  max-width: 800px !important;
+}
+
+.text-normal {
+    font-size: 1em !important;
+}
+.text-sm {
+    font-size: 0.875em !important;
+}
+.text-xs {
+    font-size: 0.75em !important;
+}
+
+.grip-btn:hover, .grip-btn:focus {
+  background: #e9ecef !important;
+  color: #868e96 !important;
+}
+.grip-btn:active {
+  background: #dee2e6 !important;
+  color: #495057 !important;
+}
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+.invalid-feedback {
+  color: #dc3545 !important;
+}
