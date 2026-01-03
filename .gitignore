@@ -1,0 +1,17 @@
+# IDE
+.idea/
+
+# Node modules
+node_modules/
+
+# Root package files (these should be in backend/frontend subdirectories)
+package.json
+package-lock.json
+
+# Native app (not tracked in git)
+todo-app-native/
+
+# OS files
+.DS_Store
+Thumbs.db
+
